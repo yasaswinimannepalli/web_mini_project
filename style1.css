@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #263238;
+}
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px #00000015;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+.logo {
+    color: #174c3c;
+    font-size: 28px;
+}
+.logo span {
+    color: #e89b43;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.navbar a {
+    text-decoration: none;
+    color: #263238;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #e89b43;
+}
+.home {
+    min-height: 600px;
+    background:
+    linear-gradient(#0007, #0007),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1800")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+.home-content {
+    max-width: 650px;
+}
+.home h4 {
+    color: #ffc36c;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+.home h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.home p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.btn {
+    display: inline-block;
+    background: #e89b43;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #174c3c;
+    transform: translateY(-4px);
+}
+.intro {
+    text-align: center;
+    padding: 80px 15%;
+}
+.small-title {
+    color: #df943e;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+h2 {
+    color: #174c3c;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.intro p:last-child {
+    color: #666;
+    line-height: 1.9;
+}
+.destinations {
+    padding: 80px 8%;
+    background: #f4f8f5;
+}
+.heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.heading p {
+    color: #777;
+}
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #00000012;
+    transition: 0.4s;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px #00000025;
+}
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.card:hover img {
+    transform: scale(1.05);
+}
+.card-content {
+    padding: 22px;
+}
+.card-content h3 {
+    color: #174c3c;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+.card-content p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+.card-content span {
+    color: #df943e;
+    font-weight: bold;
+    font-size: 14px;
+}
+.experiences {
+    padding: 80px 8%;
+}
+.experience-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.experience-card {
+    text-align: center;
+    padding: 35px 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+.experience-card:hover {
+    background: #174c3c;
+    color: white;
+    transform: translateY(-8px);
+}
+.emoji {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+.experience-card h3 {
+    color: #e89b43;
+    margin-bottom: 15px;
+}
+.experience-card p {
+    color: #777;
+    line-height: 1.7;
+}
+.experience-card:hover p {
+    color: white;
+}
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 9%;
+    background: #f4f8f5;
+}
+.about-image,
+.about-content {
+    flex: 1;
+}
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.about-content p {
+    color: #666;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+.contact {
+    background: #174c3c;
+    text-align: center;
+    color: white;
+    padding: 85px 20px;
+}   
+.contact h2 {
+    color: white;
+}
+.contact p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+footer {
+    background: #102e26;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+footer h2 {
+    color: white;
+}
+footer span {
+    color: #e89b43;
+}
+footer p {
+    margin: 12px;
+    color: #ddd;
+}
+
+@media (max-width: 900px) {
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experience-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        flex-direction: column;
+    }
+}
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .home {
+        min-height: 500px;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+
+    .destination-container,
+    .experience-container {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+}
